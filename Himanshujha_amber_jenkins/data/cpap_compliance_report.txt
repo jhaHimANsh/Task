@@ -1,0 +1,28 @@
+RESMED myAir COMPLIANCE REPORT
+Patient: Amber Jenkins
+Device: AirSense 11 AutoSet
+Report Period: May 1 – June 14, 2026
+
+SUMMARY
+Usage days: 45 / 45 (100% compliance)
+Average usage per night: 6h 52m
+Average myAir score: 88
+AHI (Apnea-Hypopnea Index): 3.2 events/hour
+Mask leak rate: Low (median 4.2 L/min)
+Mask: ResMed AirFit F30i Full Face
+
+NIGHTLY DETAIL (selected)
+Date         | Hours Used | AHI  | myAir Score | Notes
+-------------|-----------|------|-------------|------
+May 25       | 7h 12m    | 2.9  | 91          |
+May 30       | 6h 05m    | 4.1  | 84          | Saturday, late night
+June 1       | 7h 20m    | 2.8  | 93          |
+June 7       | 6h 45m    | 3.6  | 87          |
+June 14      | 7h 08m    | 3.0  | 90          |
+
+CLINICAL NOTES
+Original AHI at diagnosis (2022): 22.0 events/hour
+Current AHI: 3.4 average over 90 days — significant improvement.
+Target: < 5 events/hour. Currently well within target.
+Next mask resupply: due September 2026 (quarterly cycle).
+Last order: June 5, 2026.

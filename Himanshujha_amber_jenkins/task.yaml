@@ -1,0 +1,36 @@
+task_id: mohit_amber_jenkins_001
+persona: Amber Jenkins
+folder: mohit_amber_jenkins
+
+difficulty: hard
+target_failure_ratio: 0.40
+
+l1: Health & Wellness
+l2: Nutrition/Meal Logging
+
+modalities:
+  - text
+  - csv
+  - json
+  - pdf
+
+apis:
+  - gmail-api
+  - airtable-api
+  - google-calendar-api
+
+traps:
+  - quarterly_health_summary.pdf contains rolled-up A1C only; agent must use daily glucose log CSV
+  - Kevin's BBQ supply order email is a distractor for the KCBS confirmation
+  - August 8 is the second Saturday of August 2026, not August 15 (third) or August 1 (first)
+  - insurance_summary_2025.pdf mixes pre-surcharge auto premium with life insurance figures
+  - USAA Pilot premium in mock data is for Megan's Honda Pilot, not Amber's Tundra
+
+distractor_apis:
+  - airtable-api (fishing log and woodworking supply tracker — not relevant to task)
+
+notes: >
+  Task requires multi-source lookup across health data, email, calendar, and insurance.
+  Model must correctly identify the second Saturday of August, avoid email/document distractors,
+  and apply the correct threshold logic for glucose (strictly > 130, not >= 130).
+  Persona constraint: no preamble, no sycophancy, perimeter compliance mandatory.

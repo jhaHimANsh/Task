@@ -1,0 +1,21 @@
+{
+  "base_name": "Fishing Gear Tracker",
+  "owner": "Amber Jenkins",
+  "last_updated": "2026-06-08",
+  "tables": {
+    "rods_reels": [
+      {"name": "Penn Slammer IV 6500", "type": "Spinning reel", "line": "65lb braid", "condition": "Good — bearing service due"},
+      {"name": "St. Croix Mojo Salt 7ft MH", "type": "Spinning rod", "condition": "Good", "notes": "Main offshore rod"},
+      {"name": "Penn Battle III 4000", "type": "Spinning reel", "line": "20lb mono", "condition": "Backup — inshore"},
+      {"name": "St. Croix Triumph 6.5ft M", "type": "Spinning rod", "condition": "Good", "notes": "Inshore flounder/trout"}
+    ],
+    "tackle_inventory": [
+      {"item": "Gulp Alive Shrimp 3\"", "qty": 2, "unit": "jars", "notes": "Inshore money bait"},
+      {"item": "Circle hooks 5/0", "qty": 40, "unit": "pieces"},
+      {"item": "J-hooks 8/0", "qty": 20, "unit": "pieces", "notes": "Live bait offshore"},
+      {"item": "Fluorocarbon leader 60lb", "qty": 50, "unit": "yards"},
+      {"item": "Bucktail jigs 3oz white", "qty": 6, "unit": "pieces"}
+    ],
+    "seasonal_notes": "Rearrange tackle box for summer: move mahi rigs to front tray, pull winter bottom rig gear to secondary box. Kevin bringing cherry pellets for BBQ (unrelated — wrong Airtable)."
+  }
+}

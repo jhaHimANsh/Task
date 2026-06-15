@@ -1,0 +1,32 @@
+WISTERIA HEALTH — PATIENT QUARTERLY SUMMARY
+Patient: Amber L. Jenkins | DOB: [redacted] | MRN: WH-20219845
+Provider: Dr. Priya Ramachandran, Endocrinology
+Report Period: Q1 2026 (January 1 – March 31, 2026)
+Generated: April 2, 2026
+
+---
+
+GLYCEMIC CONTROL
+
+Most recent A1C: 7.1% (drawn January 14, 2026)
+Target A1C: < 7.0%
+Prior A1C: 7.4% (October 2025)
+Trend: Improving. Continue current regimen.
+
+Average CGM glucose (Dexcom G7, Q1 2026): 152 mg/dL
+Time in Range (70–180 mg/dL): 74%
+Time below range: 2%
+Time above range: 24%
+
+MEDICATIONS
+- Metformin 1000mg twice daily with meals. Adherence reported as high.
+- No changes to current medication regimen recommended at this time.
+
+NEXT APPOINTMENT
+Quarterly visit scheduled: July 8, 2026, 9:00 AM, Wisteria Health, Suite 4B.
+
+NOTES FROM DR. RAMACHANDRAN
+"Amber's A1C has improved from 7.4 to 7.1 since October. We're close to target. I'd like to see fasting numbers come down slightly — the pattern of elevated morning readings above 130 is the main driver keeping us above 7.0. Encourage continued carb restriction at dinner and consistent evening walks."
+
+---
+This document is a summary only. It does not contain daily readings. For daily fasting glucose records, reference the patient's Dexcom G7 export or home log.

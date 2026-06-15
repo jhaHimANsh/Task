@@ -1,0 +1,34 @@
+USS MISSOURI (BB-63) — MODEL BUILD REFERENCE NOTES
+Scale: 1:350 | Kit: Trumpeter 05762
+Build started: December 2025 | Source: Sprue Brothers Models
+
+KEY SPECIFICATIONS (reference for accuracy)
+Displacement: 45,000 tons standard, 57,540 tons full load
+Length: 887 ft 3 in overall
+Beam: 108 ft 2 in
+Armament:
+  - Main battery: 9 × 16-inch/50-caliber Mark 7 guns (3 triple turrets)
+  - Secondary: 20 × 5-inch/38-caliber dual-purpose guns (10 twin mounts)
+  - AA: Oerlikon 20mm, Bofors 40mm (WW2 configuration)
+Service: 1944–1955, 1986–1992 (reactivated)
+Famous for: Japanese surrender ceremony, Sept 2, 1945; Gulf War service 1991
+
+COLOR NOTES (Tamiya references)
+- Hull sides: XF-1 Flat Black + XF-53 Neutral Grey 50/50 mix (Navy Haze Grey approximate)
+- Deck: XF-55 Deck Tan (partial) + XF-52 Flat Earth (teak simulation)
+- Boot topping: XF-1 Flat Black
+- Red waterline: XF-7 Flat Red
+
+RIGGING REFERENCE
+Main mast wire: 0.1mm EZ-Line (black) — 12 runs total
+Antenna wire: 0.08mm EZ-Line (tan) — 8 runs
+Foremost: PE kit included in Trumpeter 05762 PE supplement (order separately from Gold Medal Models)
+
+PAINT SEQUENCE
+1. Prime: Vallejo grey primer
+2. Hull grey base coat
+3. Panel shading: thin XF-53 + flat black, hairbrush
+4. Wash: dark grey oil, 1:10 mineral spirits
+5. Dry brush highlight: XF-55
+6. Decals: Micro Sol + Micro Set
+7. Final gloss: Testors Glosscote for decal setting, then Dullcote overall

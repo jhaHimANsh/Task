@@ -1,0 +1,33 @@
+{
+  "account_holder": "Amber L. Jenkins",
+  "policy_number": "USAA-VA-2847391",
+  "policy_type": "Personal Auto",
+  "insurer": "USAA",
+  "renewal_date": "2027-03",
+  "vehicles": [
+    {
+      "vehicle": "2022 Toyota Tundra",
+      "vin_last4": "4471",
+      "primary_driver": "Amber Jenkins",
+      "monthly_premium": 138.00,
+      "annual_premium": 1656.00
+    },
+    {
+      "vehicle": "2023 Honda Pilot",
+      "vin_last4": "8823",
+      "primary_driver": "Megan Jenkins",
+      "monthly_premium": 72.00,
+      "annual_premium": 864.00
+    }
+  ],
+  "teen_driver_surcharge": {
+    "driver": "Kai Jenkins",
+    "added": "2026-01",
+    "monthly_surcharge": 48.00,
+    "allocated_to": "2022 Toyota Tundra"
+  },
+  "total_household_monthly_premium": 258.00,
+  "tundra_total_monthly_premium": 138.00,
+  "tundra_pre_surcharge_monthly_premium": 90.00,
+  "note": "Teen driver surcharge of $48/month added January 2026 when Kai Jenkins (DOB Sept 22, 2009) received provisional license. Allocated to Tundra policy. Pilot premium unchanged."
+}

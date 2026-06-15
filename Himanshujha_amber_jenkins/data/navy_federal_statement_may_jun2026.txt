@@ -1,0 +1,34 @@
+NAVY FEDERAL CREDIT UNION — CHECKING ACCOUNT STATEMENT
+Account Holder: Amber L. Jenkins | Megan P. Jenkins (joint)
+Account: ****4421 | Statement Period: May 1 – June 14, 2026
+
+OPENING BALANCE: $7,240.00
+
+DEBITS
+05/01  Mortgage auto-pay (Navy Federal Mortgage)       -$2,200.00
+05/01  Vanguard 529 Kai auto-transfer                   -$400.00
+05/01  Vanguard 529 Hana auto-transfer                  -$300.00
+05/05  Costco (Megan)                                   -$287.45
+05/12  USAA Auto Insurance                              -$258.00
+05/13  Harris Teeter                                    -$94.33
+05/14  Metformin + Lisinopril (Costco Pharmacy)         -$30.00
+05/15  Ally HYSA transfer                               -$500.00
+05/18  Woodcraft                                        -$148.00
+05/20  Dining — Kobe Japanese Steakhouse                -$127.80
+05/28  Dining — Captain George's                         -$94.00
+05/30  TruGreen lawn                                     -$55.00
+06/01  Mortgage auto-pay                               -$2,200.00
+06/01  Vanguard 529 Kai                                  -$400.00
+06/01  Vanguard 529 Hana                                 -$300.00
+06/02  Costco                                           -$302.55
+06/05  CPAP Supply USA                                   -$89.00
+06/12  USAA Auto Insurance                              -$258.00
+
+CREDITS
+05/15  Amber payroll — Ursamark Partners (bi-weekly)  +$5,692.31
+05/29  Amber payroll — Ursamark Partners              +$5,692.31
+05/15  Megan payroll — NNPS (bi-weekly)               +$3,653.85
+05/29  Megan payroll — NNPS                           +$3,653.85
+06/12  Amber payroll — Ursamark Partners              +$5,692.31
+
+CLOSING BALANCE (as of June 14): $8,320.34

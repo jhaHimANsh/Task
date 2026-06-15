@@ -1,0 +1,24 @@
+{
+  "base_name": "Workshop Supply Tracker",
+  "owner": "Amber Jenkins",
+  "last_updated": "2026-06-10",
+  "tables": {
+    "lumber_inventory": [
+      {"item": "Cherry hardwood 1x4x8", "qty": 12, "unit": "boards", "source": "Woodcraft", "cost_each": 18.50, "status": "In stock — lattice screen project"},
+      {"item": "Cherry hardwood 1x6x8", "qty": 4, "unit": "boards", "source": "Woodcraft", "cost_each": 24.00, "status": "In stock"},
+      {"item": "Basswood sheet 1/8 x 6 x 24", "qty": 8, "unit": "sheets", "source": "Hobby Lobby", "cost_each": 4.99, "status": "For ship model framing — nearly depleted"},
+      {"item": "Walnut turning blank", "qty": 2, "unit": "pieces", "source": "Woodcraft", "cost_each": 32.00, "status": "Future project — chisel handles"}
+    ],
+    "tool_consumables": [
+      {"item": "Lie-Nielsen chisel oil (jojoba)", "qty": 1, "unit": "bottle", "status": "Low — reorder"},
+      {"item": "Sandpaper 220 grit", "qty": 30, "unit": "sheets", "status": "Good"},
+      {"item": "Sandpaper 120 grit", "qty": 12, "unit": "sheets", "status": "Low"},
+      {"item": "Titebond III glue", "qty": 1, "unit": "32oz bottle", "status": "Half full"}
+    ],
+    "reorder_list": [
+      "Lie-Nielsen chisel oil",
+      "Sandpaper 120 grit (50-pack)",
+      "Basswood sheet 1/8 (12 more sheets)"
+    ]
+  }
+}
